@@ -9,8 +9,8 @@ Brandon Walker
 
 ## Run
 
-Run the app
+Run the app:  
 `pipenv run app`
 
-Retrain the model
+Retrain the model:  
 `pipenv run train`
