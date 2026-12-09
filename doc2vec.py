@@ -43,7 +43,7 @@ def create_tagged_documents_list(df, tag_cols=TAG_COLS, include_smiles=True):
     return docs
 
 def create_model(tagged_documents_list: list, vector_size: int = 2):
-    return Doc2Vec(tagged_documents_list, vector_size=vector_size, window = 5, epochs = 100, min_count = 1, dm = 1, sample = 0)
+    return Doc2Vec(tagged_documents_list, vector_size=vector_size, window = 5, epochs = 10, min_count = 1, dm = 1, sample = 0)
 
 def train_model():
     tagged_documents = create_tagged_documents_list(df)
@@ -65,4 +65,4 @@ def train_model():
     #for word, score in closest_words:
     #    print(f"{word}: {score:.4f}")
 
-train_model()
+#train_model()

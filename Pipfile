@@ -7,8 +7,8 @@ name = "pypi"
 python_version = "3.12"
 
 [packages]
-gensim = "==4.3.3"
-numpy = "<2"
+gensim = "*"
+numpy = "*"
 scipy = "*"
 pandas = "*"
 rdkit = "*"
