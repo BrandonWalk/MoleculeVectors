@@ -14,8 +14,10 @@ pandas = "*"
 rdkit = "*"
 streamlit = "*"
 pillow = "*"
+plotly = "*"
 
 
 [scripts]
 app = "streamlit run app.py"
 train = "python doc2vec.py"
+train-legacy = "python doc2vec.py --tokens smiles --legacy --out model"
